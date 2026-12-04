@@ -2,6 +2,34 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "port672-b8357d5dcb",
+      "sourceId": "port672",
+      "title": "Alteração em Portaria MAPA nº 672/2024 — SISBI-POA",
+      "summary": "O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «- Consulte a lista de nomes padronizados disponíveis para cadastro de produtos no e-SISBI, clicando aqui .» Trechos removidos: «- Consulte a lista de nomes padronizados disponíveis para cadastro de produtos no e-SISBI, clicando aqui.»",
+      "authority": "Ministério da Agricultura e Pecuária",
+      "sourceTitle": "Portaria MAPA nº 672/2024 — SISBI-POA",
+      "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/defesa-agropecuaria/suasa/sisbi-1",
+      "detectedAt": "2026-12-04T10:40:06.999Z",
+      "previousHash": "4d43dc1db1734b22e216263948684cc3fc0848c19b6bca7ed121332d0716e408",
+      "newHash": "b8357d5dcb85e4846faf5ef5bc22542c2ea883c1a033931541b027fd656bb3ac",
+      "addedLinks": [],
+      "unstable": false
+    },
+    {
+      "id": "port532-2e3ed34916",
+      "sourceId": "port532",
+      "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
+      "summary": "O arquivo PDF desta fonte oficial foi alterado ou substituído desde a última varredura. Abra a fonte e compare com a versão anterior.",
+      "authority": "Ministério da Pesca e Aquicultura",
+      "sourceTitle": "Portaria MPA nº 532/2025 — Nomes de peixes",
+      "sourceUrl": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/nomenclatura-de-peixes-de-interesse-comercial/copy_of_Port5322025MPApeixesnomescomunsecientficos.pdf",
+      "detectedAt": "2026-12-04T10:40:06.999Z",
+      "previousHash": "f78cbc0314015921a4f255ff28f8de04ad75b534da615924214f0b16c687755f",
+      "newHash": "2e3ed34916491e3260cd13a023a164cedf7ae65517f18d1050625ae72c760aec",
+      "addedLinks": [],
+      "unstable": true
+    },
+    {
       "id": "port532-f78cbc0314",
       "sourceId": "port532",
       "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
