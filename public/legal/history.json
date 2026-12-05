@@ -2,6 +2,53 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "mapaPortal-b31aa5de3b",
+      "sourceId": "mapaPortal",
+      "title": "Alteração em Portal oficial MAPA — Legislação de produtos de origem animal",
+      "summary": "O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «PORTARIA SDA/MAPA Nº 1.717, DE 30 DE NOVEMBRO DE 2026 - Aprova o Regulamento Técnico de Identidade e Qualidade do Composto Lácteo, destinado ao consumo humano.» Trechos removidos: «PORTARIA SDA/MAPA Nº 1.170, DE 26 DE AGOSTO DE 2024 - Aprova o Regulamento Técnico de Identidade e Qualidade de compost…»",
+      "authority": "Ministério da Agricultura e Pecuária",
+      "sourceTitle": "Portal oficial MAPA — Legislação de produtos de origem animal",
+      "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "detectedAt": "2026-12-05T02:55:03.716Z",
+      "previousHash": "947ac1a82ff3c229effcc3f44f5a925b29085bb436431036782549be876098dc",
+      "newHash": "b31aa5de3ba57fe9ac79ff516968a343cbf46999a407dbb8da7d49826529160c",
+      "addedLinks": [],
+      "unstable": false
+    },
+    {
+      "id": "port46-b31aa5de3b",
+      "sourceId": "port46",
+      "title": "Alteração em Portaria MAPA nº 46/1998 — APPCC",
+      "summary": "Há novas referências nesta página oficial. O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «PORTARIA SDA/MAPA Nº 1.717, DE 30 DE NOVEMBRO DE 2026 - Aprova o Regulamento Técnico de Identidade e Qualidade do Composto Lácteo, destinado ao consumo humano.» Trechos removidos: «PORTARIA SDA/MAPA Nº 1.170, DE 26 DE AGOSTO DE 2024 - Aprova o Regulamento Técnico de Identidade e Qualidade de compost…»",
+      "authority": "MAPA",
+      "sourceTitle": "Portaria MAPA nº 46/1998 — APPCC",
+      "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "detectedAt": "2026-12-05T02:55:03.716Z",
+      "previousHash": "947ac1a82ff3c229effcc3f44f5a925b29085bb436431036782549be876098dc",
+      "newHash": "b31aa5de3ba57fe9ac79ff516968a343cbf46999a407dbb8da7d49826529160c",
+      "addedLinks": [
+        {
+          "title": "PORTARIA SDA/MAPA Nº 1.717, DE 30 DE NOVEMBRO DE 2026",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/Port17172026RTcompostolcteo.pdf"
+        }
+      ],
+      "unstable": false
+    },
+    {
+      "id": "port532-8d36e44fc7",
+      "sourceId": "port532",
+      "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
+      "summary": "O arquivo PDF desta fonte oficial foi alterado ou substituído desde a última varredura. Abra a fonte e compare com a versão anterior.",
+      "authority": "Ministério da Pesca e Aquicultura",
+      "sourceTitle": "Portaria MPA nº 532/2025 — Nomes de peixes",
+      "sourceUrl": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/nomenclatura-de-peixes-de-interesse-comercial/copy_of_Port5322025MPApeixesnomescomunsecientficos.pdf",
+      "detectedAt": "2026-12-05T02:55:03.716Z",
+      "previousHash": "2e3ed34916491e3260cd13a023a164cedf7ae65517f18d1050625ae72c760aec",
+      "newHash": "8d36e44fc7c687c540bc97878b854ee716c62fb542f2d931cee50e42f8a66154",
+      "addedLinks": [],
+      "unstable": true
+    },
+    {
       "id": "port672-b8357d5dcb",
       "sourceId": "port672",
       "title": "Alteração em Portaria MAPA nº 672/2024 — SISBI-POA",
