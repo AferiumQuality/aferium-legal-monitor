@@ -2,6 +2,20 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "port532-f9ebcb1e65",
+      "sourceId": "port532",
+      "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
+      "summary": "O arquivo PDF desta fonte oficial foi alterado ou substituído desde a última varredura. Abra a fonte e compare com a versão anterior.",
+      "authority": "Ministério da Pesca e Aquicultura",
+      "sourceTitle": "Portaria MPA nº 532/2025 — Nomes de peixes",
+      "sourceUrl": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/nomenclatura-de-peixes-de-interesse-comercial/copy_of_Port5322025MPApeixesnomescomunsecientficos.pdf",
+      "detectedAt": "2026-12-11T02:35:20.943Z",
+      "previousHash": "94c113c89829aae205bd61bc7eff67665dd7a51f5fc5fb8295490f93ff0eceae",
+      "newHash": "f9ebcb1e653713e335b1fadcf47242a6f8aebc528633d81cfcae4c6e970d1330",
+      "addedLinks": [],
+      "unstable": true
+    },
+    {
       "id": "port930-9a09ffb230",
       "sourceId": "port930",
       "title": "Alteração em Portaria MAPA nº 930/2026 — atualização do e-Sisbi",
