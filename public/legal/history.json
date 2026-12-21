@@ -2,6 +2,20 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "lgpd-fa0e0209b5",
+      "sourceId": "lgpd",
+      "title": "Alteração em Lei Federal nº 13.709/2018 — LGPD",
+      "summary": "O texto desta fonte oficial mudou desde a última varredura. Trechos removidos: «pela Lei nº 15.452, de 2026)»",
+      "authority": "Presidência da República / ANPD",
+      "sourceTitle": "Lei Federal nº 13.709/2018 — LGPD",
+      "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "detectedAt": "2026-12-21T18:55:24.931Z",
+      "previousHash": "8831d9de09ca4da3dee02e73be1ba7229e1f5a0d233ebe59205c2a4ebffd4eb8",
+      "newHash": "fa0e0209b50a97e382be46607a7b0a94cf1eaa76befce476368d1be31996e42b",
+      "addedLinks": [],
+      "unstable": false
+    },
+    {
       "id": "port532-4b1571f84b",
       "sourceId": "port532",
       "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
