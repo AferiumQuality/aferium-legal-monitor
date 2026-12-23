@@ -2,6 +2,48 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "port930-1e970cb731",
+      "sourceId": "port930",
+      "title": "Alteração em Portaria MAPA nº 930/2026 — atualização do e-Sisbi",
+      "summary": "O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «Criado em 23/09/2020 14:06 Modificado em 22/12/2026 17:33 Compartilhe :» Trechos removidos: «Criado em 23/09/2020 14:06 Modificado em 02/12/2026 13:57 Compartilhe :»",
+      "authority": "MAPA",
+      "sourceTitle": "Portaria MAPA nº 930/2026 — atualização do e-Sisbi",
+      "sourceUrl": "https://www.in.gov.br/web/dou/-/portaria-mapa-n-930-de-1-de-julho-de-2026-716336146",
+      "detectedAt": "2026-12-23T01:21:26.115Z",
+      "previousHash": "9a09ffb2308c5e1b6f01ec3d61598c18cfcdcfb0b3e031721578429265359372",
+      "newHash": "1e970cb73148a569782b941316408db998c7935d724eca050114589c341365b1",
+      "addedLinks": [],
+      "unstable": false
+    },
+    {
+      "id": "port532-148bf0511d",
+      "sourceId": "port532",
+      "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
+      "summary": "O arquivo PDF desta fonte oficial foi alterado ou substituído desde a última varredura. Abra a fonte e compare com a versão anterior.",
+      "authority": "Ministério da Pesca e Aquicultura",
+      "sourceTitle": "Portaria MPA nº 532/2025 — Nomes de peixes",
+      "sourceUrl": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/nomenclatura-de-peixes-de-interesse-comercial/copy_of_Port5322025MPApeixesnomescomunsecientficos.pdf",
+      "detectedAt": "2026-12-23T01:21:26.115Z",
+      "previousHash": "4b1571f84b695dc24a4f6a3dab3b310626ebddce91ddd5dc6bbb5bdbf627286a",
+      "newHash": "148bf0511dbd527f8112955b0865190c33b03a6dff8ebdc1fe7dc064f4e7fc92",
+      "addedLinks": [],
+      "unstable": true
+    },
+    {
+      "id": "port1626-1e970cb731",
+      "sourceId": "port1626",
+      "title": "Alteração em Portaria SDA/MAPA nº 1.626/2026 — antimicrobianos em pescado",
+      "summary": "O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «Criado em 23/09/2020 14:06 Modificado em 22/12/2026 17:33 Compartilhe :» Trechos removidos: «Criado em 23/09/2020 14:06 Modificado em 02/12/2026 13:57 Compartilhe :»",
+      "authority": "SDA / MAPA",
+      "sourceTitle": "Portaria SDA/MAPA nº 1.626/2026 — antimicrobianos em pescado",
+      "sourceUrl": "https://www.in.gov.br/web/dou/-/portaria-sda/mapa-n-1.626-de-14-de-maio-de-2026-705705604",
+      "detectedAt": "2026-12-23T01:21:26.115Z",
+      "previousHash": "9a09ffb2308c5e1b6f01ec3d61598c18cfcdcfb0b3e031721578429265359372",
+      "newHash": "1e970cb73148a569782b941316408db998c7935d724eca050114589c341365b1",
+      "addedLinks": [],
+      "unstable": false
+    },
+    {
       "id": "lgpd-fa0e0209b5",
       "sourceId": "lgpd",
       "title": "Alteração em Lei Federal nº 13.709/2018 — LGPD",
