@@ -2,6 +2,57 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "mapaPortal-688d5bcce6",
+      "sourceId": "mapaPortal",
+      "title": "Alteração em Portal oficial MAPA — Legislação de produtos de origem animal",
+      "summary": "O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «PORTARIA SDA/MAPA Nº 1.724, DE 18 DE DEZEMBRO DE 2026 - Estabelece os procedimentos de importação, de reinspeção, do Programa de Avaliação de Conformidade de P…» Trechos removidos: «INSTRUÇÃO NORMATIVA Nº 34, DE 25 DE SETEMBRO DE 2018 - Ficam aprovados os procedimentos de autorização prévia de import…»",
+      "authority": "Ministério da Agricultura e Pecuária",
+      "sourceTitle": "Portal oficial MAPA — Legislação de produtos de origem animal",
+      "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "detectedAt": "2026-12-24T16:28:05.428Z",
+      "previousHash": "b31aa5de3ba57fe9ac79ff516968a343cbf46999a407dbb8da7d49826529160c",
+      "newHash": "688d5bcce6dab4f8c296b80456222533dc7c01527d495d36e6a65a999c0f7cb0",
+      "addedLinks": [],
+      "unstable": false
+    },
+    {
+      "id": "port46-688d5bcce6",
+      "sourceId": "port46",
+      "title": "Alteração em Portaria MAPA nº 46/1998 — APPCC",
+      "summary": "Há novas referências nesta página oficial. O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «PORTARIA SDA/MAPA Nº 1.724, DE 18 DE DEZEMBRO DE 2026 - Estabelece os procedimentos de importação, de reinspeção, do Programa de Avaliação de Conformidade de P…» Trechos removidos: «INSTRUÇÃO NORMATIVA Nº 34, DE 25 DE SETEMBRO DE 2018 - Ficam aprovados os procedimentos de autorização prévia de import…»",
+      "authority": "MAPA",
+      "sourceTitle": "Portaria MAPA nº 46/1998 — APPCC",
+      "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "detectedAt": "2026-12-24T16:28:05.428Z",
+      "previousHash": "b31aa5de3ba57fe9ac79ff516968a343cbf46999a407dbb8da7d49826529160c",
+      "newHash": "688d5bcce6dab4f8c296b80456222533dc7c01527d495d36e6a65a999c0f7cb0",
+      "addedLinks": [
+        {
+          "title": "PORTARIA SDA/MAPA Nº 1.273, DE 2 DE MAIO DE 2025",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/copy_of_Port10232024Desempenhosanitriodoabatedourodeavesdecorte.pdf"
+        },
+        {
+          "title": "PORTARIA SDA/MAPA Nº 1.724, DE 18 DE DEZEMBRO DE 2026",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/Port17242026ImportaodePOA.pdf"
+        }
+      ],
+      "unstable": false
+    },
+    {
+      "id": "port532-1c6d2a92cc",
+      "sourceId": "port532",
+      "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
+      "summary": "O arquivo PDF desta fonte oficial foi alterado ou substituído desde a última varredura. Abra a fonte e compare com a versão anterior.",
+      "authority": "Ministério da Pesca e Aquicultura",
+      "sourceTitle": "Portaria MPA nº 532/2025 — Nomes de peixes",
+      "sourceUrl": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/nomenclatura-de-peixes-de-interesse-comercial/copy_of_Port5322025MPApeixesnomescomunsecientficos.pdf",
+      "detectedAt": "2026-12-24T16:28:05.428Z",
+      "previousHash": "084dd9e0bf1281deba8b5f80e6ee491d1503b1c237a9d96de782a957e4830b19",
+      "newHash": "1c6d2a92cc97c154ddaeaf24bf58e2e2c5bbe5c547a7189a6d79035874876da1",
+      "addedLinks": [],
+      "unstable": true
+    },
+    {
       "id": "port532-084dd9e0bf",
       "sourceId": "port532",
       "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
