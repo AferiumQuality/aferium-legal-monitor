@@ -2,6 +2,53 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "mapaPortal-596d73469f",
+      "sourceId": "mapaPortal",
+      "title": "Alteração em Portal oficial MAPA — Legislação de produtos de origem animal",
+      "summary": "O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «Lei nº 15.475, de 23 de julho de 2026 - Proíbe a produção e a comercialização de qualquer produto alimentício obtido por meio de método de alimentação forçada …»",
+      "authority": "Ministério da Agricultura e Pecuária",
+      "sourceTitle": "Portal oficial MAPA — Legislação de produtos de origem animal",
+      "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "detectedAt": "2026-12-29T17:13:07.929Z",
+      "previousHash": "688d5bcce6dab4f8c296b80456222533dc7c01527d495d36e6a65a999c0f7cb0",
+      "newHash": "596d73469fbd5c4bbd04db1799e6e8186e798f21a8c39d131d6c173fe4c97cf4",
+      "addedLinks": [],
+      "unstable": false
+    },
+    {
+      "id": "port46-596d73469f",
+      "sourceId": "port46",
+      "title": "Alteração em Portaria MAPA nº 46/1998 — APPCC",
+      "summary": "Há novas referências nesta página oficial. O texto desta fonte oficial mudou desde a última varredura. Trechos novos: «Lei nº 15.475, de 23 de julho de 2026 - Proíbe a produção e a comercialização de qualquer produto alimentício obtido por meio de método de alimentação forçada …»",
+      "authority": "MAPA",
+      "sourceTitle": "Portaria MAPA nº 46/1998 — APPCC",
+      "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "detectedAt": "2026-12-29T17:13:07.929Z",
+      "previousHash": "688d5bcce6dab4f8c296b80456222533dc7c01527d495d36e6a65a999c0f7cb0",
+      "newHash": "596d73469fbd5c4bbd04db1799e6e8186e798f21a8c39d131d6c173fe4c97cf4",
+      "addedLinks": [
+        {
+          "title": "Lei nº 15.475, de 23 de julho de 2026",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15475.htm"
+        }
+      ],
+      "unstable": false
+    },
+    {
+      "id": "port532-e8b33adc2c",
+      "sourceId": "port532",
+      "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
+      "summary": "O arquivo PDF desta fonte oficial foi alterado ou substituído desde a última varredura. Abra a fonte e compare com a versão anterior.",
+      "authority": "Ministério da Pesca e Aquicultura",
+      "sourceTitle": "Portaria MPA nº 532/2025 — Nomes de peixes",
+      "sourceUrl": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/nomenclatura-de-peixes-de-interesse-comercial/copy_of_Port5322025MPApeixesnomescomunsecientficos.pdf",
+      "detectedAt": "2026-12-29T17:13:07.929Z",
+      "previousHash": "c5fc697d25faf3dad870351c6f7c9e73c892a00b49f37cdbd940dfa745735e8f",
+      "newHash": "e8b33adc2c82714dcd7e285261fcde1ec4cc81490d47ec5ac88ad35434752e17",
+      "addedLinks": [],
+      "unstable": true
+    },
+    {
       "id": "port532-c5fc697d25",
       "sourceId": "port532",
       "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
