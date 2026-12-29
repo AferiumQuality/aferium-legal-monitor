@@ -2,6 +2,20 @@
   "schemaVersion": 2,
   "items": [
     {
+      "id": "port532-c5fc697d25",
+      "sourceId": "port532",
+      "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
+      "summary": "O arquivo PDF desta fonte oficial foi alterado ou substituído desde a última varredura. Abra a fonte e compare com a versão anterior.",
+      "authority": "Ministério da Pesca e Aquicultura",
+      "sourceTitle": "Portaria MPA nº 532/2025 — Nomes de peixes",
+      "sourceUrl": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/nomenclatura-de-peixes-de-interesse-comercial/copy_of_Port5322025MPApeixesnomescomunsecientficos.pdf",
+      "detectedAt": "2026-12-29T03:42:15.928Z",
+      "previousHash": "82e4ee81bf10bfe76d02493befda12930f021cd9f4a1e11f20110084485563c5",
+      "newHash": "c5fc697d25faf3dad870351c6f7c9e73c892a00b49f37cdbd940dfa745735e8f",
+      "addedLinks": [],
+      "unstable": true
+    },
+    {
       "id": "port532-82e4ee81bf",
       "sourceId": "port532",
       "title": "Alteração em Portaria MPA nº 532/2025 — Nomes de peixes",
